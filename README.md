@@ -1,5 +1,7 @@
 # hanzoai/template — canonical Go backend skeleton
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/service-template&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/service-template&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/service-template&ref=main&action=deploy)
+
 This is the one-way shape for a Hanzo-stack Go backend. Copy the tree, rename
 `template` everywhere, and wire your routes. Do **not** deviate from the
 layout without a spec change in `~/work/hanzo/ARCHITECTURE.md`.
