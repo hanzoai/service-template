@@ -19,7 +19,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/hanzoai/base/tools/claims"
+	"hanzo.ai/base/tools/claims"
 	"github.com/hanzoai/template/api"
 	"github.com/hanzoai/template/config"
 	"github.com/hanzoai/template/store"

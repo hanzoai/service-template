@@ -9,15 +9,15 @@ import (
 	"fmt"
 	"strings"
 
-	basestore "github.com/hanzoai/base/store"
-	"github.com/hanzoai/base/tools/filesystem"
+	basestore "hanzo.ai/base/store"
+	"hanzo.ai/base/tools/filesystem"
 	"github.com/hanzoai/template/config"
 )
 
 // New builds a MultiTenantStore from Config. It resolves the object-store
 // URL into a filesystem.System (S3, GCS, or local file) and applies the
 // pod-level LRU / idle-TTL settings.
-func New(cfg config.Config) (*basestore.MultiTenantStore, error) {
+func New(cfg config.Config) (*basestore.OrgStore, error) {
 	fs, err := resolveObjectStore(cfg.ObjectStoreURL)
 	if err != nil {
 		return nil, fmt.Errorf("store: object store %q: %w", cfg.ObjectStoreURL, err)

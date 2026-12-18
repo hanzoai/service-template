@@ -16,8 +16,8 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/hanzoai/base/tools/claims"
-	"github.com/hanzoai/dbx"
+	"hanzo.ai/base/tools/claims"
+	"hanzo.ai/dbx"
 )
 
 // Router wires the full HTTP mux. Takes the app handle (which owns the
